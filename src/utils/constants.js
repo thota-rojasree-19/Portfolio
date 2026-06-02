@@ -14,7 +14,7 @@ export const PERSONAL = {
   location: "India",
   github: "https://github.com/thota-rojasree-19",
   linkedin: "https://www.linkedin.com/in/thota-rojasree-8b15b3280/",
-  resume: "#", // Replace with actual resume link
+  resume: "https://drive.google.com/file/d/1wIDEH5pawVJ08Ck4SWPd7IZZM9RBXomB/view?usp=drivesdk", // Replace with actual resume link
   bio: "A passionate Full Stack Developer from India, specializing in the MERN stack and Generative AI. I love building impactful web applications and exploring the intersection of AI and software engineering.",
   objective:
     "Seeking a challenging role as a Full Stack / MERN Stack Developer where I can apply my skills in React.js, Node.js, MongoDB, and AI to build scalable, user-centric applications that create real-world impact.",
