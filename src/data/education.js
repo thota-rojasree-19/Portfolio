@@ -1,0 +1,31 @@
+export const education = [
+  {
+    id: 1,
+    degree: "Bachelor of Technology",
+    field: "Computer Science & Engineering",
+    institution: "Rajiv Gaandhi University of Knowledge Technologies, RK Valley ",
+    location: "India",
+    duration: "2022 - 2026",
+    grade: "CGPA: 8.60 / 10",
+    description:
+      "Specializing in Full Stack Development, AI/ML, and Software Engineering. Active participant in hackathons and coding competitions.",
+    courses: ["Data Structures & Algorithms", "Database Management", "Machine Learning", "Web Technologies", "Computer Networks", "Operating Systems"],
+    icon: "FaGraduationCap",
+    color: "from-blue-600 to-indigo-700",
+    current: true,
+  },
+  {
+    id: 2,
+    degree: "Intermediate (MPC)",
+    field: "Mathematics, Physics & Chemistry",
+    institution: "Rajiv Gaandhi University of Knowledge Technologies, RK Valley ",
+    location: "Andhra Pradesh, India",
+    duration: "2019 - 2020",
+    grade: "CGPA: 8.83/10",
+    description: "Completed intermediate education with distinction in Mathematics and Science.",
+    courses: ["Mathematics", "Physics", "Chemistry"],
+    icon: "FaSchool",
+    color: "from-cyan-500 to-blue-600",
+    current: false,
+  },
+];

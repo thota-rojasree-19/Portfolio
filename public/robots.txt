@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://thota-rojasree.vercel.app/sitemap.xml
